@@ -23,9 +23,6 @@ function App() {
           // style={}
           className='h-24 w-25 rounded-4xl'
         />
-        <p href="cinema" className='text-black text-5xl mr-60 font-[Roboto] italic'>
-          MOVIE
-        </p>
 
         <div>
           <input type="search"
@@ -53,6 +50,7 @@ function App() {
               key={movie.name}
               image={movie.image} 
               rating={movie.rating}
+              trailerYoutubeId={movie.trailerYoutubeId}
             /> 
           )) 
         ): (<p>Фильмы не найдены </p>)}
